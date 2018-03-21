@@ -1,0 +1,10 @@
+- Compute (**EC2** - Elastic Compute Cloud)
+- Migration (Move Infrastructure to and from AWS)
+- Migration Service (Transfer Data to and from AWS)
+- Security & Identity Compliance (**IAM** - Authorization and Authentication)
+- Storage (**S3** - Simple Storage Service - File Storage - Object based file system)
+- Networking and Content Delivery (**Route53** - Domain name system, redirect system)
+- Messaging (Simple Email Service)
+- Database (RDS - Relational Data Service)
+- Management Tools (Cloud Watch - Monitor all Cloud Infrastructure)
+
