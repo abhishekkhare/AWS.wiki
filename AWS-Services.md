@@ -12,4 +12,12 @@
 - **Cloudfront** - Content Delivery Network
 - **Elastic Block Storage** - Acts as a HardDrive for EC2. Cannot be used independently and has to be used in conjunction with EC2. An EC2 can have multiple EBS but an EBS can only be connected to one and only EC2.
 - **Glacier** - Data archiving service. Data is stored on magnetic tapes and hence cheaper. Data that is not frequently used is stored on Glacier.
-- **SnowBall** - 
+- **SnowBall** - Physical Device that is used to transfer data to and from AWS to DataCentre. This is mostly used when the data to be transferred is huge.
+- **Storage gateway** - Provide seamless integration between datacenter and AWS.
+
+### Database Service
+- **RDS** - Relational Database Service. All DB maintenance services is provided.
+- **Aurora** - A DB based on MySQL and provided by Amazon.
+- **DynamoDB** - A NOSQL database that is managed automatically. 
+- **Elastic Cache** - Setup, Manage and Scale distributed cache in cloud.
+- **RedShift** - Data warehouse service that provides analytics on the data.
